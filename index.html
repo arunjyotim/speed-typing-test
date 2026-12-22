@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+<meta charset="utf-8">
+<title>speed typing test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header class="header">
+<h1>speed typing test</h1>
+<div class="stats">
+<div class="stat">
+<span class="stat-label">wpm</span>
+<span id="wpm-val" class="stat-num">0</span>
+</div>
+<div class="stat">
+<span class="stat-label">acc</span>
+<span id="acc-val" class="stat-num">100%</span>
+</div>
+<div class="stat">
+<span class="stat-label">time</span>
+<span id="time-val" class="stat-num">30</span>
+</div>
+</div>
+</header>
+<section id="test-area" class="test-area">
+<div id="word-display" class="word-display"></div>
+<input type="text" id="word-input" class="word-input" autocomplete="off" autocapitalize="off" spellcheck="false" disabled>
+</section>
+<footer class="footer">
+<button id="start-btn" class="btn">start test</button>
+<button id="reset-btn" class="btn" disabled>reset</button>
+</footer>
+<section id="results-area" class="results-area hidden">
+<h2>test finished</h2>
+<p>your speed was <strong id="final-wpm">0</strong> words per minute with <strong id="final-acc">100%</strong> accuracy.</p>
+<button id="restart-btn" class="btn">try again</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
